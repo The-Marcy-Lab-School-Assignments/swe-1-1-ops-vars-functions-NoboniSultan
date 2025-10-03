@@ -1,16 +1,16 @@
-function add(a, b) {
+const add = (a, b) => {
   return a + b;
 }
 
-function subtract(a, b) {
+const subtract = (a, b) => {
   return a - b;
 }
 
-function multiply(a, b) {
+const multiply = (a, b) => {
   return a * b;
 }
 
-function power(a, b) {
+const power = (a, b) => {
   return a ** b;
 }
 
